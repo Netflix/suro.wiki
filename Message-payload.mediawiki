@@ -2,9 +2,10 @@ Suro client is communicating with Suro server using Apache Thrift(version 0.7). 
 
 Message header will contain the following information:
 * RoutingKey:
-* tag list: Extra information of the client, By default the following tags are included:
+* tag list: Extra textual information of the client, By default the following tags are included:
 ** hostname: the name of machine
 ** app: the name of application which the machine is running
+** dataType: the type of data
 * SerDe: to reduce the size of header, instead of SerDe class name, this field is indicating the id of SerDe class. So, customizable SerDe class should not conflict with existing ids.
 * Compression: 0 means no compression, 1 means LZF compression, which is default.
 
