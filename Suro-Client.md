@@ -1,0 +1,1 @@
+There are two types of Suro clients, synchronous and asynchronous one. Synchronous one is useful to send the message one by one to ensure the message is delivered to Suro server side. Also, it exposes the method sending message set.
