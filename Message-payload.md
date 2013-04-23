@@ -1,0 +1,1 @@
+Suro client is communicating with Suro server using Apache Thrift(version 0.7). Suro message payload is binary  formatted and supporting customizable SerDe and compression.
