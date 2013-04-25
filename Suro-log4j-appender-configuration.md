@@ -1,0 +1,1 @@
+com.netflix.suro.input.Log4jAppender can be used as the Suro client.
