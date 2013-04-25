@@ -15,8 +15,8 @@
 | Key | Description | Default value |
 | ------------- |:-------------:| -----:|
 | SuroClient.minimum.reconnect.timeInterval| The client will keep the connection during this time interval whenever possible. Time unit is millisecond| 90000 |
-| SuroClient.reconnect.interval| The client will change the connection through connection pooling |
-| SuroClient.reconnect.timeInterval||
+| SuroClient.reconnect.interval| The client will change the connection through connection pooling when it sends message sets up to this count | 240 |
+| SuroClient.reconnect.timeInterval| The client will change the connection through connection pooling when the connection has been used for this time interval. Time unit is millisecond. | 30000|
 
 # asynchronous client configuration
 | Key | Description | Default value |
@@ -34,3 +34,5 @@
 | ------------- |:-------------:| -----:|
 | SuroClient.compression | Compression codec, 0 means no compression, 1 means LZF compression | 1 |
 | SuroClient.serDe | SerDe class id, 0 means StringSerDe | 0 |
+| SuroClient.app | application tag | "defaultApp" |
+| SuroClient.dataType | dataType tag | "defaultDataType" |
