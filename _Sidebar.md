@@ -1,6 +1,7 @@
 * [[Message payload]]
 * [[Suro client]]
 ** [[Suro client configuration]]
+** [[Suro log4j appender configuration]]
 * [[Suro server]]
 ** [[Message Routing Map]]
 ** [[Sink configuration]]
