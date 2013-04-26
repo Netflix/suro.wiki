@@ -5,4 +5,5 @@
 * [[Suro server]]
 ** [[Message Routing Map]]
 ** [[Sink configuration]]
+** [[Suro server configuration]]
 * [[Customization]]
