@@ -14,7 +14,6 @@ Sink is the destination of the data. It can be local file(LocalFileSink), remote
 
 * LocalFileSink: text file or Hadoop sequence file is supported.
 * S3FileSink: It embeds LocalFileSink and upload the file to AWS S3.
-* Kafka0.7Sink: It sends messages to Kafka 0.7 broker
 
 ### MessageRouter
 
