@@ -12,8 +12,8 @@ As Suro asynchronous client has two types of internal message queue, Suro server
 
 Sink is the destination of the data. It can be local file(LocalFileSink), remote file(RemoteFileSink such as S3FileSink), other data pipeline such as Kafka, Elasticsearch, Cassandra. Currently, the following sinks are provided:
 
-* LocalFileSink: text file or Hadoop sequence file is supported.
-* S3FileSink: It embeds LocalFileSink and upload the file to AWS S3.
+* [[LocalFileSink]]: text file or Hadoop sequence file is supported.
+* [[S3FileSink]]: It embeds LocalFileSink and upload the file to AWS S3.
 
 ### MessageRouter
 
