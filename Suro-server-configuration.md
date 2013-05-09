@@ -1,4 +1,4 @@
-# ThriftServer configuration
+### ThriftServer configuration
 
 | Key | Description | Default value |
 | ------------- |:-------------:| -----:|
@@ -9,20 +9,20 @@
 | SuroServr.socketSendBufferBytes | Thrift socket send buffer size | 1024 * 1024 * 2(2MB) |
 | SuroServr.socketRecvBufferBytes | Thrift socket recv buffer size | 1024 * 1024 * 2(2MB) |
 
-# MessageQueue configuration
+### MessageQueue configuration
 
 | Key | Description | Default value |
 | ------------- |:-------------:| -----:|
 | SuroServer.queueType | MessageQueue type, can be memory or file | memory |
 | SuroServer.memoryQueueSize | If memory MessageQueue is used, its capacity should be defined. Unit is the number of MessageSet. | 100 |
 
-# MessageRouter configuration
+### MessageRouter configuration
 
 | Key | Description | Default value |
 | ------------- |:-------------:| -----:|
 | SuroServer.messageRouterThreads | The number of threads in MessageRouter which is polling MessageSet from MessageQueue and routing messages to their sinks. | 2 |
 
-# Status server configuration
+### Status server configuration
 
 | Key | Description | Default value |
 | ------------- |:-------------:| -----:|
