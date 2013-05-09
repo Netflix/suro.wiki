@@ -1,7 +1,7 @@
 Suro client is communicating with Suro server using Apache Thrift(version 0.7). Suro message payload is binary  formatted and supporting customizable SerDe and compression.
 
 Message header will contain the following information:
-* RoutingKey:
+* RoutingKey: We can decide which sink we should route the message as the routing key. Usually, it can be the name of data source.
 * tag list: Extra textual information of the client, By default the following tags are included:
 ** hostname: the name of machine
 ** app: the name of application which the machine is running
