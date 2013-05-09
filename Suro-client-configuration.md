@@ -26,7 +26,7 @@
 | SuroClient.asyncTimeout | Even the number of messages is less than the above value, the client will send messages in the queue in regular basis of this period. Time unit is millisecond. | 5000 |
 | SuroClient.asyncQueueType | can be either file or memory. | memory |
 | SuroClient.asyncMessageQueueCapacity | The capacity of memory queue. The unit is number of messages. | 10000 |
-| SuroClient.asyncJobQueueCapacity | The capacity of asynchronous job queue. The unit is number of MessageSet. | asyncMessageQueueCapacity / asyncBatchSize |
+| SuroClient.asyncJobQueueCapacity | The capacity of asynchronous job queue. The unit is number of MessageSet. | async message queue capacity divided by async batch size |
 | SuroClient.asyncFilQueuePath | file queue directory path | /logs/suroClient |
 
 ### Message payload configuration
