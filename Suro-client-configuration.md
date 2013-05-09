@@ -13,7 +13,7 @@
 
 ### server connection retention configuration
 | Key | Description | Default value |
-| ------------- |-------------| -----|
+| ---- |-------------| ---|
 | SuroClient.minimum.reconnect.timeInterval| The client will keep the connection during this time interval whenever possible. Time unit is millisecond| 90000 |
 | SuroClient.reconnect.interval| The client will change the connection through connection pooling when it sends message sets up to this count | 240 |
 | SuroClient.reconnect.timeInterval| The client will change the connection through connection pooling when the connection has been used for this time interval. Time unit is millisecond. | 30000|
