@@ -7,7 +7,7 @@ S3FileSink is embedding local file sink. It writes messages through local file s
 If the default value is not specified, it's required.
 
 | Property | Description | Type | Default value |
-| ------------- |-------------|
+| ------------- |-------------| --- | --- |
 | localFileSink | local file sink configuration | String ||
 | bucket | S3 bucket name | String ||
 | s3Endpoint | S3 bucket end point | s3.amazonaws.com |
