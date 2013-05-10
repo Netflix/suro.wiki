@@ -3,6 +3,12 @@
   * [[Suro client configuration]]
   * [[Suro log4j appender configuration]]
 * [[Suro server]]
+  * [[Sink]]
+    * [[LocalFileSink]]
+    * [[S3FileSink]]
+      * [[RemotePrefixFormatter]]
+  * [[Notify]]
+  
   * [[Message Routing Map]]
   * [[Sink configuration]]
   * [[Suro server configuration]]
