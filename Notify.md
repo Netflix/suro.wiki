@@ -13,7 +13,7 @@ It uses BlockingQueue internally. send() method offers message into the queue an
 | length | capacity of of the queue  | int | 100 |
 | recvTimeout | time out value in milliseconds on polling the queue | int | 1000 |
 
-### SQSNotify: "type":"sqs"
+### SQSNotify: ```"type":"sqs"```
 
 It sends the message to AWS SQS. Its properties are the following:
 
