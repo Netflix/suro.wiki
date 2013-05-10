@@ -1,3 +1,4 @@
+* [[Building Suro client and server]]
 * [[Message payload]]
 * [[Suro client]]
   * [[Suro client configuration]]
