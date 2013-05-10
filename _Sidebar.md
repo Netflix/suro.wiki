@@ -4,6 +4,7 @@
   * [[Suro client configuration]]
   * [[Suro log4j appender configuration]]
 * [[Suro server]]
+  * [[How to run Suro server]]
   * [[LocalFileSink]]
   * [[S3FileSink]]
     * [[RemotePrefixFormatter]]
