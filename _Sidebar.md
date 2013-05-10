@@ -12,3 +12,5 @@
   * [[Sink configuration]]
   * [[Suro server configuration]]
 * [[Customization]]
+* "Javadoc-Suro Client":http://netflix.github.com/suro/javadoc/suro-client/index.html
+* "Javadoc-Suro Server":http://netflix.github.com/suro/javadoc/suro-server/index.html
