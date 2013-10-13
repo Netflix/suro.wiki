@@ -21,5 +21,7 @@
     ``` 
 
 * You can find the following artifacts 
+     * Suro core (./suro-client/build/libs/suro-core-XXX.jar )
      * Suro server (./suro-server/build/libs/suro-server-XXX.jar )
-     * Suro Client (./suro-client/build/libs/suro-client-XXX.jar )
+     * Suro client (./suro-client/build/libs/suro-client-XXX.jar )
+     * Suro kafka sink (./suro-client/build/libs/suro-kafka-XXX.jar )
