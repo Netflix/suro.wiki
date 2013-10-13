@@ -33,6 +33,4 @@
 | Key | Description | Default value |
 | ------------- |-------------| -----|
 | SuroClient.compression | Compression codec, 0 means no compression, 1 means LZF compression | 1 |
-| SuroClient.serDe | SerDe class id, 0 means StringSerDe | 0 |
 | SuroClient.app | application tag | "defaultApp" |
-| SuroClient.dataType | dataType tag | "defaultDataType" |
