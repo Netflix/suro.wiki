@@ -26,3 +26,7 @@ The following is the example of routing map:
 ```
 
 Messages with routing_key1 will be routed to sink1 and sink2. Before routing, if the message body does not have "prefix", it would be dropped. Similarly, messages with routing_key2 will be delivered to sink2 and sink3. For routing_key2, all messages will be sent to sink2 and sink3 because it doesn't have any filter.
+
+# Unregistered routing key
+
+For unregistered routing keys, all of them would be sent to 'default' sink in sink configuration.
