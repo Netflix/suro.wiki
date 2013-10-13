@@ -9,7 +9,7 @@ It does not do anything about notification. It returns null on recv() method.
 It uses BlockingQueue internally. send() method offers message into the queue and recv() method polls from the queue. Its properties are the following:
 
 | Key | Description | type | Default value |
-| ------------- |-------------| -----|
+| ------------- |-------------| -----|----|
 | length | capacity of of the queue  | int | 100 |
 | recvTimeout | time out value in milliseconds on polling the queue | int | 1000 |
 
@@ -18,9 +18,9 @@ It uses BlockingQueue internally. send() method offers message into the queue an
 It sends the message to AWS SQS. Its properties are the following:
 
 | Key | Description | type | Default value |
-| ------------- |-------------| -----|
-| queues | the list of SQS queue names | List<String> ||
-| region | AWS region where SQS queues are | String||
+| ------------- |-------------| -----|----|
+| queues | the list of SQS queue names | List<String> |
+| region | AWS region where SQS queues are | String|
 | connectionTimeout | SQS API client configuration connection timeout in milliseconds | long | 50000 |
 | maxConnections | SQS API client configuration the number of connections | int | 50 |
 | socketTimeout | SQS API client configuration socket timeout in milliseconds | long | 50000 |
