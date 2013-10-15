@@ -12,7 +12,7 @@ Sink configuration is also Json map string whose key is the id of the sink and t
             "bucket": "fileSink1"
         }
     },
-   "fileSink2": {
+   "anotherFileSink": {
         "type": "S3FileSink",
         "localFileSink": {
             "type": "LocalFileSink",
