@@ -4,7 +4,7 @@ Sink configuration is also Json map string whose key is the id of the sink and t
 
 ```
 {
-    "fileSink1": {
+    "default": {
         "type": "S3FileSink",
         "localFileSink": {
             "type": "LocalFileSink",
@@ -22,3 +22,4 @@ Sink configuration is also Json map string whose key is the id of the sink and t
     }
 }
 ```
+There should be at least one sink with the 'default' as id. If there's no 'default' sink, suro server would not start with an error message saying "default sink should be defined". If the data source is not registered in the routing map, all messages with unregistered topic would be sent through 'default' sink.
