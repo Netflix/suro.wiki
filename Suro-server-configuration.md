@@ -14,7 +14,10 @@
 | Key | Description | Default value |
 | ------------- |:-------------:| -----:|
 | SuroServer.queueType | MessageQueue type, can be memory or file | memory |
-| SuroServer.memoryQueueSize | If memory MessageQueue is used, its capacity should be defined. Unit is the number of MessageSet. | 100 |
+| SuroServer.memoryQueueCapacity | If memory MessageQueue is used, its capacity should be defined. Unit is the number of MessageSet. | 100 |
+| SuroServer.fileQueuePath | Directory where file based message queue is stored | /logs/suroserver |
+| SuroServer.fileQueueName | Subdirectory name of file based message queue | messageset |
+| SuroServer.fileQueueGCPeriod | Garbage collection period of file based message queue | PT1h(one hour) |
 
 ### MessageRouter configuration
 
