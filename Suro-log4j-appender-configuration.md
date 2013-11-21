@@ -6,7 +6,7 @@ log4j.appender.SURO=com.netflix.suro.input.Log4jAppender
 The common prefix log4j.appender.SURO is omitted at the table.
 
 | Key | Description | Default value |
-| ------------- |:-------------:| -----:|
+| ------------- |-------------| -----:|
 | formatterClass | Log4j appender is converting LoggingEvent object to text data only. formatterClass is implementing logic how to convert LoggingEvent object to text. | JsonLog4jFormatter|
 | datetimeFormat | The format of datetime field in log line | yyyy-MM-dd'T'HH:mm:ss,SSS|
 | app | Message header application tag | defaultApp |
