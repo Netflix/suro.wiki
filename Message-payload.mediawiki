@@ -3,7 +3,7 @@ Suro client is communicating with Suro server using Apache Thrift(version 0.7.0)
 Message header will contain the following information:
 * Application name: The name of application where messages are being sent through Suro client.
 * RoutingKey: We can decide which sink should route the message with the routing key. Usually, it can be the name of data source.
-* Compression: 0 means no compression, 1 means LZF compression. By default, no compression is used.
+* Compression: 0 means no compression, 1 means LZF compression. By default, LZF compression is used.
 * CRC
 
 Message body is byte array where the Java object is serialized using SerDe and Compression.
