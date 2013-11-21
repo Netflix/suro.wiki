@@ -3,6 +3,7 @@
 * [[Suro client]]
   * [[Suro client configuration]]
   * [[Suro log4j appender configuration]]
+  * [[Suro JsonLog4jFormatter]]
 * [[Suro server]]
   * [[How to run Suro server]]
   * [[LocalFileSink]]
