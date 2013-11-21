@@ -6,4 +6,4 @@ Alike other client implementation, Suro client is connection pooling. The major 
 
 ### Asynchronous queue
 
-User can choose from the memory queue and file backed queue. Memory queue is more efficient than file backed queue in the throughput perspective by 25% but when the senders cannot follow up the incoming message traffic, bounded memory queue will drop messages. Meanwhile, file backed queue is not bounded with the ample disk space, almost 0% message loss can be expected. The file backed queue implementation is [bigqueue](https://github.com/bulldog2011/bigqueue).
+User can choose the memory queue or file backed queue. Memory queue is more efficient than file backed queue in the throughput perspective by 25% but when the senders cannot follow up the incoming message traffic, bounded memory queue will drop messages. Meanwhile, file backed queue is not bounded with the ample disk space, almost 0% message loss can be expected. The file backed queue implementation is [bigqueue](https://github.com/bulldog2011/bigqueue).
