@@ -22,7 +22,7 @@
 | Key | Description | Default value |
 | ------------- |-------------| -----|
 | SuroClient.asyncSenderThreads | the number of sender threads | 3 |
-| SuroClient.asyncBatchSize | the number of messages are up to this value, the client will create and send MessageSet | 200 |
+| SuroClient.asyncBatchSize | When the number of messages queued is up to this value, the client will create and send MessageSet | 200 |
 | SuroClient.asyncTimeout | Even the number of messages is less than the above value, the client will send messages in the queue in regular basis of this period. Time unit is millisecond. | 5000 |
 | SuroClient.asyncQueueType | can be either file or memory. | memory |
 | SuroClient.asyncMessageQueueCapacity | The capacity of memory queue. The unit is number of messages. | 10000 |
