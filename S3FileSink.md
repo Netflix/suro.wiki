@@ -1,6 +1,6 @@
 ### Behavior
 
-S3FileSink is embedding local file sink. It writes messages through local file sink and when its local file sink rotates the file, it tries to upload to S3. S3FileSink can be alerted the file rotation from local file sink through local file sink's Notify interface.
+S3FileSink is embedding local file sink. It writes messages to the local file sink and when its local file sink rotates the file, it uploads to S3. When the local file sink rotates the file, its Notify would have the list of files to upload. S3FileSink can get the list of files by ```Notify.recv()```.
 
 ### Properties
 
