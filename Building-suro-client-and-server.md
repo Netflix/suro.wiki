@@ -1,4 +1,4 @@
-# Sample suro client
+### Sample suro client
 
 After setting the dependency `com.netflix.suro:suro-client:<latest version>`, you can create the suro client as the following sample code.
 
@@ -15,4 +15,4 @@ client.send(new Message("routingKey", "testMessage".getBytes()));
 client.shutdown();
 ```
 
-# Starting suro server
+### Starting suro server
