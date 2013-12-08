@@ -1,10 +1,10 @@
-Notify is communication interface from and to sinks. For example, LocalFileSink can notify its file rotation to S3FileSink and S3FileSink can get notification from LocalFileSink and start uploading. After uploading is finished, S3FileSink can send the notification somewhere using Notify interface. Notify interface can be created with Json string with the ```type``` property. Notify interface is sending String message with send() method and receiving String message with recv() method.
+```Notice``` is communication interface from and to sinks. For example, LocalFileSink can notify its file rotation to S3FileSink and S3FileSink can get notification from LocalFileSink and start uploading. After uploading is finished, S3FileSink can send the notification somewhere using Notice interface. Notice interface can be created with Json string with the ```type``` property. Notice interface is sending String message with send() method and receiving String message with recv() method.
 
-### NoNotify: ```"type":"no"```
+### NoNotice: ```"type":"no"```
 
 It does not do anything about notification. It returns null on recv() method.
 
-### QueueNotify: ```"type":"queue"```
+### QueueNotice: ```"type":"queue"```
 
 It uses BlockingQueue internally. send() method offers message into the queue and recv() method polls from the queue. Its properties are the following:
 
@@ -13,7 +13,7 @@ It uses BlockingQueue internally. send() method offers message into the queue an
 | length | capacity of of the queue  | int | 100 |
 | recvTimeout | time out value in milliseconds on polling the queue | int | 1000 |
 
-### SQSNotify: ```"type":"sqs"```
+### SQSNotice: ```"type":"sqs"```
 
 It sends the message to AWS SQS. Its properties are the following:
 
