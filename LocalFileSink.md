@@ -16,7 +16,7 @@ If the default value is not specified, it is required.
 | maxFileSize | when the file size reaches to this value, local file sink will rotate the file - close current file, create a new file and write message set to the new file. | long | 104857600(100MB) |
 | rotationPeriod | local file sink will rotate the file with this period. It can be ISO period string such as PT10m or milliseconds value. | String | PT1m |
 | minPercentFreeDisk | when the disk is filled and the free disk space percentage is getting bigger than this threshold value, local file sink will abort the operation and it will make Suro server stop taking the traffic. | int | 50 |
-| notify | It describes Notify interface for how to notify its progress.| Notify | QueueNotify |
+| notice | It describes Notice interface for how to notify its progress.| Notice | QueueNotice |
 | queue4Sink | Which queue would be used | MessageQueue4Sink | Memory based queue with the capacity as 10,000 messages |
 | batchSize | Maximum number of queued messages | int | 200 |
 | batchTimeout | Maximum time to buffer data | int | 1000(ms)|
