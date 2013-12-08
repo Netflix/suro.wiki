@@ -10,7 +10,7 @@
   * [[S3FileSink]]
     * [[RemotePrefixFormatter]]
   * [[KafkaSink]]
-  * [[Notify]]
+  * [[Notice]]
   * [[Message Routing Map]]
   * [[Sink configuration]]
   * [[Suro server configuration]]
