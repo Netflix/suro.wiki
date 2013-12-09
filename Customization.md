@@ -1,6 +1,6 @@
-###How to set up AWS credential
+###Setting up AWS Credentials
 
-To use S3FileSink or SQSNotify, we should specify AWS credential to Suro server. For the security reason, if we do not want to write AWS secret key and access key on configuration file, we can set up custom AWS credential implementing ```com.amazonaws.auth.AWSCredentialProvider``` by extending Guice module. For example, currently, ```SuroModule``` initializing PropertyAWSCredentialProvider is used with the following code
+To use S3FileSink or SQSNotice, we need to specify AWS credentials for Suro server. For the security reason, if we do not want to write AWS secret key and access key on configuration file, we can set up custom AWS credential implementing ```com.amazonaws.auth.AWSCredentialProvider``` by extending Guice module. For example, a ```SuroModule``` that initializes PropertyAWSCredentialProvider is used with the following code
 
 ```java
 public class SuroModule extends AbstractModule {
@@ -57,7 +57,7 @@ public class PropertyAWSCredentialsProvider implements AWSCredentialsProvider {
 }
 ```
 
-If you want to customize AWSCredentialProvider, try as the following sample:
+To customize AWSCredentialProvider, try the following sample:
 
 ```java
 bind(AWSCredentialsProvider.class)
