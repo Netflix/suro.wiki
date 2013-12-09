@@ -2,9 +2,9 @@ A routing map defines where to send the message according to its routing key and
 
 * where: list of sink ids
 * filter: When the filter is applied to a message and its return value is true, the message will be routed to the specified sinks. Currently, three kinds of filters are supported: 
-** A regex filter that is applied on the string representation of messages
-** A XPath-based filter that can be applied to any Javabean-like object as well Java collection objects. It can be customized to support arbitrary payload encoding. Suro by default supports JSON encoded payload.
-** A routing key filter that applies regex patterns on routing key only 
+    * A regex filter that is applied on the string representation of messages
+    * A XPath-based filter that can be applied to any Javabean-like object as well Java collection objects. It can be customized to support arbitrary payload encoding. Suro by default supports JSON encoded payload.
+    * A routing key filter that applies regex patterns on routing key only 
 
 The following is the example of routing map:
 ```
