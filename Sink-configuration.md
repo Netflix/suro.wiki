@@ -1,4 +1,4 @@
-Sink configuration is also Json map string whose key is the id of the sink and the value is sink configuration.
+Sink configuration is also of JSON format. Each sink can be identified with a key.
 
 ### Example with two S3FileSinks
 
@@ -32,4 +32,4 @@ Sink configuration is also Json map string whose key is the id of the sink and t
 }
 ```
 
-There should be at least one sink with the 'default' as id. If there's no 'default' sink, suro server would not start with an error message saying "default sink should be defined". If the data source is not registered in the routing map, all messages with unregistered topic would be sent through 'default' sink.
+There should be at least one sink with the 'default' as id. If there's no 'default' sink, suro server would not start, and will throw an error message saying "default sink should be defined". If a data source is not registered in the routing map, all messages with unregistered topic would be sent to the 'default' sink.
