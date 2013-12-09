@@ -1,5 +1,13 @@
 XPathFilter works with XPaths. Each message object is treated as a graph, and path in the graph is queried with XPath. See [JXPath](http://commons.apache.org/proper/commons-jxpath/) to see what XPath capability is supported. 
 
+## Filter
+
+### Syntax
+[[images/filter.png]]
+
+### Examples
+xpath("//a/b/c") = "foo" or xpath("count") = 12
+
 <table>
         <tr><td>[[images/filter.png]]</td><td>xpath("//a/b/c") = "foo" or xpath("count") = 12</td></tr>
 
