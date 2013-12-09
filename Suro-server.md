@@ -16,6 +16,8 @@ Sink is the destination of the data. It can be local file(LocalFileSink), remote
 * [[S3FileSink]]: It embeds LocalFileSink and upload the file to AWS S3.
 * [[KafkaSink]]: Sends messages to Kafka 0.8 broker.
 
+We may also later open source sinks for ElasticSearch, HTTP/HTTPs endpoints, and Cassandra. 
+
 ### MessageRouter
 
 MessageRouter dispatches messages to sinks according to their routing key and filtering rules. User can define message routing map as Json string.
