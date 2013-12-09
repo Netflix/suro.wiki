@@ -5,6 +5,7 @@ After setting the dependency `com.netflix.suro:suro-client:<latest version>`, yo
 Only two properties are required: 
 * client's load balancer type
 * client's server information. 
+
 All other properties have default values. 
 
 ```java
@@ -19,3 +20,16 @@ client.shutdown();
 ```
 
 ### Starting suro server
+
+If you don't need to customize any sink plugins, you can use ```suro-server-<version number>.jar``` directly without any further packaging. There are six command line arguments.
+
+* -p : Properties file path. Not required, if missing, all default server values would be used.
+* -m : Routing map json file path. Required even though you set up this property at Archaius backend.
+* -s : Sink configuration json file path. Required as routing map json file path.
+* -c : control port number, optional, default value is 9090
+* -a : AWS access key, optional
+* -k : AWS secret key, optional
+
+```shell
+java -cp <library path> com.netflix.suro.SuroServer -m conf/routingmap.json -s conf/sink.json
+```
