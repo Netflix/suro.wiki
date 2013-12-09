@@ -12,7 +12,7 @@
   * [[KafkaSink]]
   * [[Notice]]
   * [[Message Routing Map]]
-    *[[XPathFilter Syntax]]
+    * [[XPathFilter Syntax]]
   * [[Sink configuration]]
   * [[Suro server configuration]]
 * [[Customization]]
