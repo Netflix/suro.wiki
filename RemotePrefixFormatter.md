@@ -1,7 +1,7 @@
-When the remote file sink such as [[S3FileSink]] uploads the file from local file system, it needs to add some prefix such as directory name. We can configure this prefix with RemotePrefixFormatter.
+When a remote file sink such as [[S3FileSink]] uploads a file from the local file system, it may need to add some prefix such as directory name. We can configure this prefix with RemotePrefixFormatter.
 
 ###StaticPrefixFormatter: ```"type":"static"```
-This adds the static prefix string specified by the property "prefix". For example, with the following configuration, [[S3FileSink]] will upload the file after attaching the ```suroServer1-``` at the beginning of the file name.
+This adds the static prefix string specified by the property "prefix". For example, with the following configuration, [[S3FileSink]] will upload a file after attaching the ```suroServer1-``` at the beginning of the file name.
 
 ```
 {
