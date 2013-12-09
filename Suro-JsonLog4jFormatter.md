@@ -1,4 +1,4 @@
-JsonLog4jFormatter is getting Java Map object from LoggingEvent.getMessage(). If you want to use JsonLog4jFormatter, you should set up Log4j to put Java Map to LoggingEvent instead of String.
+JsonLog4jFormatter assumes LoggingEvent.getMessage() returns a Map payload, and serializes it into a log line. If we want to use JsonLog4jFormatter, you should configure Log4j to put Java Map to LoggingEvent instead of String.
 
 This will populate the following additional fields to JSON string.
 
