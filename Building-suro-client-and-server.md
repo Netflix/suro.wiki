@@ -6,6 +6,40 @@ With the following simple gradle wrapper command, you can build suro libraries.
 ./gradlew build
 ```
 
+### Maven references
+
+For file backed queue, we're using [BigQueue](https://github.com/bulldog2011/bigqueue) library. Since BigQueue is not deployed to the maven central, we need to add the following additional maven reference.
+```
+<dependency>
+  <groupId>com.leansoft</groupId>
+  <artifactId>bigqueue</artifactId>
+  <version>0.7.0</version>
+</dependency>
+
+<repository>
+  <id>github.release.repo</id>
+  <url>https://raw.github.com/bulldog2011/bulldog-repo/master/repo/releases/</url>
+</repository>
+```
+
+For the suro-client
+```
+<dependency>
+  <groupId>com.netlfix.suro</groupId>
+  <artifactId>suro-client</artifactId>
+  <version>0.2.1</version>
+</dependency>
+```
+
+For the suro-server
+```
+<dependency>
+  <groupId>com.netlfix.suro</groupId>
+  <artifactId>suro-server</artifactId>
+  <version>0.2.1</version>
+</dependency>
+```
+
 ### Sample Suro Client
 
 After setting the dependency `com.netflix.suro:suro-client:<latest version>`, you can create a Suro client as shown by the following sample code.
