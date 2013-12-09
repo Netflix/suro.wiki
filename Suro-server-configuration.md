@@ -3,7 +3,7 @@
 | Key | Description | Default value |
 | ------------- |-------------| -----|
 | SuroServer.port | ThriftServer listen socket port | 7101 |
-| SuroServer.startupTimeout | If ThriftServer does not start listening within this interval, ThriftServer will be finished right away. Time unit is milisecond. | 5000 |
+| SuroServer.startupTimeout | If ThriftServer does not start listening within this interval, ThriftServer will terminate right away. Time unit is milisecond. | 5000 |
 | SuroServer.thriftWorkerThreadNum | The number of Thrift polling worker threads | 10 |
 | SuroServer.thriftMaxReadBufferBytes | Thrift read buffer max size | 1024 * 1024 * 400(400MB) |
 | SuroServr.socketSendBufferBytes | Thrift socket send buffer size | 1024 * 1024 * 2(2MB) |
@@ -13,17 +13,17 @@
 
 | Key | Description | Default value |
 | ------------- |-------------| -----|
-| SuroServer.queueType | MessageQueue type, can be memory or file | memory |
-| SuroServer.memoryQueueCapacity | If memory MessageQueue is used, its capacity should be defined. Unit is the number of MessageSet. | 100 |
+| SuroServer.queueType | Type of the internal message queue. It can be memory or file | memory |
+| SuroServer.memoryQueueCapacity | If in-memory message queue is used, its capacity should be defined. The Unit is the number of MessageSet. | 100 |
 | SuroServer.fileQueuePath | Directory where file based message queue is stored | /logs/suroserver |
-| SuroServer.fileQueueName | Subdirectory name of file based message queue | messageset |
-| SuroServer.fileQueueGCPeriod | Garbage collection period of file based message queue | PT1h(one hour) |
+| SuroServer.fileQueueName | Subdirectory name for file-based message queue | messageset |
+| SuroServer.fileQueueGCPeriod | Garbage collection period for file-based message queue | PT1h(one hour) |
 
 ### MessageRouter configuration
 
 | Key | Description | Default value |
 | ------------- |-------------| -----|
-| SuroServer.messageRouterThreads | The number of threads in MessageRouter which is polling MessageSet from MessageQueue and routing messages to their sinks. | 2 |
+| SuroServer.messageRouterThreads | The number of threads in MessageRouter that polls MessageSet from the internal queue and routes the polled messages to their sinks. | 2 |
 
 ### Status server configuration
 
