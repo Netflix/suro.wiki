@@ -1,4 +1,4 @@
-### Sample suro client
+### Sample Suro Client
 
 After setting the dependency `com.netflix.suro:suro-client:<latest version>`, you can create a Suro client as shown by the following sample code.
 
