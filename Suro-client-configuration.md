@@ -3,7 +3,7 @@
 | ------------- |-------------| -----|
 | SuroClient.clientType | can be either async or sync | async |
 | SuroClient.connectionTimeout| timeout in millisecond when connecting to the server | 5000 |
-| SuroClient.retryCount | When the send request is not completed successfully, it will retry up to this value | 5|
+| SuroClient.retryCount | When a send request is not completed successfully, it will retry up to this value | 5|
 
 ### server connection load balancing configuration
 | Key | Description | Default value |
@@ -23,10 +23,10 @@
 | ------------- |-------------| -----|
 | SuroClient.asyncSenderThreads | the number of sender threads | 3 |
 | SuroClient.asyncBatchSize | When the number of messages queued is up to this value, the client will create and send MessageSet | 200 |
-| SuroClient.asyncTimeout | Even the number of messages is less than the above value, the client will send messages in the queue in regular basis of this period. Time unit is millisecond. | 5000 |
+| SuroClient.asyncTimeout | Even the number of messages is less than the above value, the client will send messages in the queue any way if up to this much time has elaspsed. Time unit is millisecond. | 5000 |
 | SuroClient.asyncQueueType | can be either file or memory. | memory |
-| SuroClient.asyncMessageQueueCapacity | The capacity of memory queue. The unit is number of messages. | 10000 |
-| SuroClient.asyncJobQueueCapacity | The capacity of asynchronous job queue. The unit is number of MessageSet. | async message queue capacity divided by async batch size |
+| SuroClient.asyncMessageQueueCapacity | The bound of memory queue. The unit is number of messages. | 10000 |
+| SuroClient.asyncJobQueueCapacity | The bound of asynchronous job queue. The unit is number of MessageSet. | async message queue capacity divided by async batch size |
 | SuroClient.asyncFilQueuePath | file queue directory path | /logs/suroClient |
 
 ### Message payload configuration
