@@ -16,3 +16,4 @@
   * [[Sink configuration]]
   * [[Suro server configuration]]
 * [[Customization]]
+* [[FAQ]]
