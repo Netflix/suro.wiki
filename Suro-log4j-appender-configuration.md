@@ -11,7 +11,8 @@ The common prefix log4j.appender.SURO is omitted in the table.
 | datetimeFormat | The format of datetime field in log line | yyyy-MM-dd'T'HH:mm:ss,SSS|
 | app | The value of the application field in the Message header | defaultApp |
 | dataType | The value of the data type tag in the message header.  | defaultDataType |
-| routingKey | If formatter class contains logic to extract routing key from LoggingEvent object, message routing key will be set to the one from the formatter class. Otherwise, a default routing key is needed | defaultRoutingKey |
+
+**Formatter class should contain the logic to extract routing key from LoggingEvent object and message routing key will be set to the one from the formatter class. By default, JsonLog4jFormatter and StringLog4jFormatter tries to extract routing key from log4j logging event object only when event object is Map instance.**
 
 The following properties are same as the Suro client configurations
 * compression
