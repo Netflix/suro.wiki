@@ -10,9 +10,8 @@ The common prefix log4j.appender.SURO is omitted in the table.
 | formatterClass | Log4j appender is converting LoggingEvent object to text data only. The formatterClass implements the logic of converting LoggingEvent object to text. | JsonLog4jFormatter|
 | datetimeFormat | The format of datetime field in log line | yyyy-MM-dd'T'HH:mm:ss,SSS|
 | app | The value of the application field in the Message header | defaultApp |
-| dataType | The value of the data type tag in the message header.  | defaultDataType |
 
-**Formatter class should contain the logic to extract routing key from LoggingEvent object and message routing key will be set to the one from the formatter class. By default, JsonLog4jFormatter and StringLog4jFormatter tries to extract routing key from log4j logging event object only when event object is Map instance.**
+**Formatter class should contain the logic to extract routing key from LoggingEvent object and message routing key will be set to the one from the formatter class. By default, JsonLog4jFormatter and StringLog4jFormatter tries to extract routing key from log4j logging event object only when event object is Map instance. From Map log4j logging event, "routingKey" field value will be set as the routing key.**
 
 The following properties are same as the Suro client configurations
 * compression
