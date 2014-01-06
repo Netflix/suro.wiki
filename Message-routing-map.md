@@ -47,7 +47,8 @@ The following is the example of routing map:
             }
         ]
     }
-}```
+}
+```
 
 A message with routing_key1 will be routed to sink1 and sink only if its message body contains the pattern "prefix". As for a message with routing_key2, the situation is slightly complicated: 
 * If the message contains a call path //customerInfo/country, and its value matches the regex pattern /^US/i, then the message will be dispatched to the sink2. For example, the message can be a JavaBean-like object that contains property customerInfo, which is associated with a JavaBean-like object that contains a property "country", which has value "USA". Or, the message can be of type Map<String, Map<String, String>>, and it contains a key "customerInfo", whose value contains a key "country", whose value is "USA". 
