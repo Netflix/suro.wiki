@@ -25,7 +25,7 @@ For file backed queue, we're using [BigQueue](https://github.com/bulldog2011/big
 For the suro-client
 ```
 <dependency>
-  <groupId>com.netlfix.suro</groupId>
+  <groupId>com.netflix.suro</groupId>
   <artifactId>suro-client</artifactId>
   <version>0.2.1</version>
 </dependency>
@@ -34,7 +34,7 @@ For the suro-client
 For the suro-server
 ```
 <dependency>
-  <groupId>com.netlfix.suro</groupId>
+  <groupId>com.netflix.suro</groupId>
   <artifactId>suro-server</artifactId>
   <version>0.2.1</version>
 </dependency>
