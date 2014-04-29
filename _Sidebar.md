@@ -9,6 +9,7 @@
   * [[LocalFileSink]]
   * [[S3FileSink]]
     * [[RemotePrefixFormatter]]
+  * [[HdfsFileSink]]
   * [[KafkaSink]]
   * [[Notice]]
   * [[Message Routing Map]]
