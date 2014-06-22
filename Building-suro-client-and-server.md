@@ -68,6 +68,7 @@ If you don't need to customize any sink plugins, you can use ```suro-server-<ver
 * -p : Properties file path. Not required, if missing, all default server values would be used.
 * -m : Routing map json file path. Required even though you set up this property at Archaius backend.
 * -s : Sink configuration json file path. Required as routing map json file path.
+* -i : Input source  properties file path. Required
 * -c : control port number, optional, default value is 9090
 * -a : AWS access key, optional
 * -k : AWS secret key, optional
