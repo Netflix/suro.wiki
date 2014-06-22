@@ -73,5 +73,5 @@ If you don't need to customize any sink plugins, you can use ```suro-server-<ver
 * -k : AWS secret key, optional
 
 ```shell
-java -cp <library path> com.netflix.suro.SuroServer -m conf/routingmap.json -s conf/sink.json
+java -cp <library path> com.netflix.suro.SuroServer -m conf/routingmap.json -s conf/sink.json -i conf/input.json
 ```
