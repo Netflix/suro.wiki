@@ -27,7 +27,7 @@ For the suro-client
 <dependency>
   <groupId>com.netflix.suro</groupId>
   <artifactId>suro-client</artifactId>
-  <version>0.2.1</version>
+  <version>0.2.9</version>
 </dependency>
 ```
 
@@ -36,7 +36,7 @@ For the suro-server
 <dependency>
   <groupId>com.netflix.suro</groupId>
   <artifactId>suro-server</artifactId>
-  <version>0.2.1</version>
+  <version>0.2.9</version>
 </dependency>
 ```
 
