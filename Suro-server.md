@@ -8,6 +8,10 @@ Suro server is a THsHaServer server with TNonblockingServerTransport. The Thrift
 
 Similar to Suro's asynchronous client, a MessageSetProcessor can choose to use a memory queue or a file-backed queue. The advantage of file-backed queue is that messages are written to disk first, so they will not get lost even if Suro server terminates unexpectedly.
 
+### MessageRouter
+
+MessageRouter dispatches messages to sinks according to their routing key and filtering rules. User can define message routing map as Json string.
+
 ### Sink
 
 Sink is the destination of the data. It can be local file(LocalFileSink), remote file(RemoteFileSink such as S3FileSink), or other data service such as Kafka, Elasticsearch, and Cassandra. Currently, the following sinks are open sourced:
@@ -18,7 +22,3 @@ Sink is the destination of the data. It can be local file(LocalFileSink), remote
 * [[KafkaSink]]: Sends messages to Kafka 0.8 broker.
 
 We may also later open source sinks for ElasticSearch, HTTP/HTTPs endpoints, and Cassandra. 
-
-### MessageRouter
-
-MessageRouter dispatches messages to sinks according to their routing key and filtering rules. User can define message routing map as Json string.
