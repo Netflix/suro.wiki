@@ -18,5 +18,6 @@
     * [[XPathFilter Syntax]]
   * [[Sink configuration]]
   * [[Suro server configuration]]
+  * [[Suro kafka consumer configuration]]
 * [[Customization]]
 * [[FAQ]]
