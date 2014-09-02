@@ -1,16 +1,18 @@
 SuroInput defines how Suro server consumes messages. If the input is thrift server, Suro server will get messages from Suro client thrift library. Likewise, if the input is Kafka consumer, Suro server can pull messages from kafka broker. Suro server can have multiple inputs. Suro input configuration is json file and its example for thrift server is the following. Thrift server configuration itself should be done by server properties.
 
-`[
+```
+[
     {
         "type": "thrift"
     }
-]`
+]
+```
 
 # Kafka consumer
 
 For kafka consumer, single SuroInput can consume only one topic. So, if we want to consume multiple topics from kafka broker, we can define as the following:
 
-`
+```
 [
     {
         "type":"kafka",
@@ -33,4 +35,4 @@ For kafka consumer, single SuroInput can consume only one topic. So, if we want 
         "topic": "trace_annotation"
     }
 ]
-`
+```
