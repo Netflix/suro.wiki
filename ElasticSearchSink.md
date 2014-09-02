@@ -17,7 +17,6 @@ DefaultIndexInfoBuilder can be configured with the following properties:
 * idFields
 * timestamp
 * indexSuffixFormatter
-
 * DataConverter
 * ObjectMapper
 
