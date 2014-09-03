@@ -36,3 +36,5 @@ For kafka consumer, single SuroInput can consume only one topic. So, if we want 
     }
 ]
 ```
+
+Kafka consumer needs only two properties, consumerProps and topic. consumerProps is Kafka 0.8 high level consumer properties and topic is the name of topic.
