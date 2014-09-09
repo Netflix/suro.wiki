@@ -6,6 +6,7 @@
   * [[Suro JsonLog4jFormatter]]
 * [[Suro server]]
   * [[How to run Suro server]]
+  * [[QueuedSink and ThreadPoolQueuedSink]]
   * [[LocalFileSink]]
   * [[S3FileSink]]
     * [[RemotePrefixFormatter]]
