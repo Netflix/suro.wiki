@@ -1,8 +1,10 @@
-### Behavior
+# Behavior
 
-ElasticSearchSink routes messages to ElasticSearch server v1.1.0 using ElasticSearch TransportClient included in java library. Routing key is index name and we can implement daily index rolling with IndexInfoBuilder configuration. Like KafkaSink, ElasticSearchSink has an assumption that data is json formatted. If you're using different serialization/deserialization except json, you should manually implement IndexInfoBuilder class.
+ElasticSearchSink routes messages to ElasticSearch server v1.1.0 using ElasticSearch TransportClient included in java library. We will update to REST api to remove any dependency of the specific ElasticSearch version.
 
-### IndexInfoBuilder
+Routing key is index name and we can implement daily index rolling with IndexInfoBuilder configuration. Like KafkaSink, ElasticSearchSink has an assumption that data is json formatted. If you're using different serialization/deserialization except json, you should manually implement IndexInfoBuilder class.
+
+# IndexInfoBuilder
 
 ElasticSearch requires many information including the followings:
 
@@ -13,14 +15,14 @@ ElasticSearch requires many information including the followings:
 
 DefaultIndexInfoBuilder can be configured with the following properties:
 
-* indexTypeMap
-* idFields
-* timestamp
-* indexSuffixFormatter
-* DataConverter
-* ObjectMapper
+### indexTypeMap
+### idFields
+### timestamp
+### indexSuffixFormatter
+### DataConverter
+### ObjectMapper
 
-### Properties
+# Properties
 
 The followings are common properties of ThreadPoolQueuedSink, which has a queue and thread pool.
 
