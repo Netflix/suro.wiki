@@ -1,4 +1,6 @@
-```Notice``` is is sent and received by Suro sinks. For example, LocalFileSink can notify S3FileSink about its file rotation, and S3FileSink can get notice from LocalFileSink and start uploading files accordingly. After uploading is finished, S3FileSink can send corresponding notice to the next receiver. Notice interface can be created in its JSON configuration with the ```type``` property. Notice interface sends String messages with send() method and receives String messages with recv() method.
+```Notice``` is sent and received by Suro sinks. For example, LocalFileSink can notify S3FileSink about its file rotation, and S3FileSink can get notice from LocalFileSink and start uploading files accordingly. After uploading is finished, S3FileSink can send corresponding notice to the next receiver. Notice interface can be created in its JSON configuration with the ```type``` property. Notice interface sends String messages with send() method and receives String messages with recv() method.
+
+Note that specifically, LocalFileSink should have ```queue``` type notice by default to talk with S3FileSink. Also, when ```Notice.send()``` fails, ```RemoteFileSink``` including ```S3FileSink``` and ```HdfsFileSink``` will deleting files even though uploading is successful. So, if you don't have any requirements to communicate with downstream side, you have to use ```NoNotice```.
 
 ### NoNotice: ```"type":"no"```
 
