@@ -1,6 +1,6 @@
 # Behavior
 
-ElasticSearchSink routes messages to ElasticSearch server v1.1.0 using ElasticSearch TransportClient included in java library. We will update to REST api to remove any dependency of the specific ElasticSearch version.
+ElasticSearchSink routes messages to ElasticSearch using Netflix Ribbon based REST API.
 
 Routing key is index name and we can implement daily index rolling with IndexInfoBuilder configuration. Like KafkaSink, ElasticSearchSink has an assumption that data is json formatted. If you're using different serialization/deserialization except json, you should manually implement IndexInfoBuilder class.
 
@@ -70,13 +70,6 @@ ElasticSearchSink is ThreadPoolQueuedSink and has the following common propertie
 * maxPoolSize
 * jobTimeout
 
-The followings are ElasticSearch TransportClient specific properties.
-
-* cluster.name
-* client.transport.sniff
-* client.transport.ping_timeout
-* client.transport.nodes_sampler_interval
-
 ### addressList
 
-This is the list of elasticsearch servers to connect initially. hostname and port should be separated by a colon(:) such as ```hostname:9300```. If you integrate with Eureka, vip address can be used such as ```vipAddress:9300```.
+This is the list of elasticsearch servers to connect initially. Since ElasticSearchSink is communicating with ElasticSearch through REST API, the port number should be HTTP port opened in ElasticSearch. Hostname and port should be separated by a colon(:) such as ```hostname:9200```. If you integrate with Eureka, vip address can be used such as ```vipAddress:9200```.
